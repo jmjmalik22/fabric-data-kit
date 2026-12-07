@@ -18,7 +18,7 @@ This repo ships a made-up demo company. When the user asks to use their own data
    When several sources land in the same lakehouse or warehouse, the data map cannot tell which reports each one feeds, so clicking a source lights no reports. Ask the user which semantic models each source feeds, and add an edge from the source to each of those models.
 4. For each item, add a plain-English `name` and a one-line `description` in `catalog.curated.json`, keyed by item id or `Type:Name`. Set `groupRules` so reports fall into sensible groups.
    Run `npm run catalog:missing` until it lists nothing.
-5. Run `npm test`, then `npm run dev` (needs the rayfin CLI signed in and an approved Fabric workspace), and check the data map with the user.
+5. Run `npm test`, then `npm run dev -- --workspace "<name>"` (needs the rayfin CLI signed in; ask the user which workspace to use, and never answer yes when `rayfin dev` asks to assign a capacity), and check the data map with the user.
 
 ## Start with the source and capability
 

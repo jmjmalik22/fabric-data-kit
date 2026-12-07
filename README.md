@@ -47,6 +47,8 @@ Demo mode skips sign-in and uses the bundled sample data, so no Fabric account i
 4. Write `packages/frontend/src/catalog/catalog.curated.json`: friendly names, descriptions, refresh notes, report groups, and your source systems. `npm run catalog:missing` lists anything still without a description.
 5. Run `npm run dev` to try it signed in. This runs `rayfin dev`, so the rayfin CLI must be signed in (`npx rayfin login`) and you need access to an approved Fabric workspace. `npm run demo` needs neither.
 
+   On its first run, `rayfin dev` creates a new Fabric workspace and asks before assigning it to a capacity, which could be a production capacity. To use a workspace you already have, run `npm run dev -- --workspace "<workspace name>"`.
+
 ## Deploy as a Fabric App
 
 ```sh
