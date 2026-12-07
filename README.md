@@ -1,5 +1,10 @@
 # Data Kit
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft-Fabric-0078D4)
+![React](https://img.shields.io/badge/React-Vite-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
+
 Data Kit explains how Microsoft Fabric works and maps your own data for everyone in the business. It is a small React + Vite app with two pages.
 
 - **How Fabric works** is an animated walk from your source systems, through the lakehouse and warehouse, to semantic models, reports and AI agents.
