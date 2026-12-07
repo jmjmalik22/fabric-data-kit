@@ -1,0 +1,9 @@
+{
+  "workspaces": [],
+  "types": ["Lakehouse", "Warehouse", "SemanticModel", "Report", "PaginatedReport"],
+  "hide": {
+    "exact": ["test", "test1"],
+    "contains": ["staging", "[test]", "- copy", "_poc", "_dev"],
+    "startsWith": ["dev_"]
+  }
+}

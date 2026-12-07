@@ -1,0 +1,175 @@
+{
+  "items": {
+    "Lakehouse:lake_raw": {
+      "name": "Raw data lake",
+      "description": "Data from the business systems, stored exactly as it arrived."
+    },
+    "Lakehouse:lake_clean": {
+      "name": "Cleaned data lake",
+      "description": "Raw data after duplicates and mistakes are removed."
+    },
+    "Warehouse:warehouse_gold": {
+      "name": "Gold warehouse",
+      "description": "Tidy tables for orders, stock, customers and money, ready for reports."
+    },
+    "SemanticModel:Sales model": {
+      "description": "Orders and revenue across the shop and the stores.",
+      "refresh": "Daily at 06:00"
+    },
+    "SemanticModel:Stock model": {
+      "description": "What is in the warehouse and what is on its way.",
+      "refresh": "Daily at 06:00"
+    },
+    "SemanticModel:Customer model": {
+      "description": "Who buys what, how often, and where from.",
+      "refresh": "Daily at 06:00"
+    },
+    "SemanticModel:Finance model": {
+      "description": "Costs, margins and cash.",
+      "refresh": "Daily at 06:00"
+    },
+    "Report:Daily Sales": {
+      "description": "Yesterday's orders, revenue and best sellers.",
+      "refresh": "Follows the sales model"
+    },
+    "Report:Sales by Region": {
+      "description": "Revenue by state and city, with a map.",
+      "refresh": "Follows the sales model"
+    },
+    "Report:Online Shop Performance": {
+      "description": "Visits, baskets and checkouts on the web shop.",
+      "refresh": "Follows the sales model"
+    },
+    "Report:Stock Levels": {
+      "description": "Units on hand for every product and location.",
+      "refresh": "Follows the stock model"
+    },
+    "Report:Warehouse Picking": {
+      "description": "How fast orders are picked and packed.",
+      "refresh": "Follows the stock model"
+    },
+    "Report:Customer Overview": {
+      "description": "Active customers, new customers and repeat buying.",
+      "refresh": "Follows the customer model"
+    },
+    "Report:Customer Loyalty": {
+      "description": "Loyalty members and how much they spend.",
+      "refresh": "Follows the customer model"
+    },
+    "Report:Returns Analysis": {
+      "description": "What comes back and why.",
+      "refresh": "Follows the customer model"
+    },
+    "Report:Monthly Profit": {
+      "description": "Profit and margin by month and product line.",
+      "refresh": "Follows the finance model"
+    },
+    "Report:Cash Flow": {
+      "description": "Money in and money out, week by week.",
+      "refresh": "Follows the finance model"
+    }
+  },
+  "sources": [
+    {
+      "id": "source:shop",
+      "name": "Online shop",
+      "description": "Orders and customers from the web shop."
+    },
+    {
+      "id": "source:wms",
+      "name": "Warehouse system",
+      "description": "Stock counts, picks and deliveries."
+    },
+    {
+      "id": "source:pos",
+      "name": "Point of sale",
+      "description": "Till sales from the physical stores."
+    },
+    {
+      "id": "source:crm",
+      "name": "CRM",
+      "description": "Customer details and loyalty membership."
+    },
+    {
+      "id": "source:fin",
+      "name": "Finance",
+      "description": "The ledger: costs, invoices and payments."
+    }
+  ],
+  "edges": [
+    [
+      "source:shop",
+      "ade4a66d-3f45-4372-97c3-ff1c4bd836ec"
+    ],
+    [
+      "source:wms",
+      "ade4a66d-3f45-4372-97c3-ff1c4bd836ec"
+    ],
+    [
+      "source:pos",
+      "ade4a66d-3f45-4372-97c3-ff1c4bd836ec"
+    ],
+    [
+      "source:crm",
+      "ade4a66d-3f45-4372-97c3-ff1c4bd836ec"
+    ],
+    [
+      "source:fin",
+      "ade4a66d-3f45-4372-97c3-ff1c4bd836ec"
+    ],
+    [
+      "source:shop",
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623"
+    ],
+    [
+      "source:pos",
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623"
+    ],
+    [
+      "source:wms",
+      "7efa0fc7-143f-467b-b990-e6347bb79226"
+    ],
+    [
+      "source:crm",
+      "fb937482-fff8-45f9-b089-dcb7bc534a59"
+    ],
+    [
+      "source:shop",
+      "fb937482-fff8-45f9-b089-dcb7bc534a59"
+    ],
+    [
+      "source:fin",
+      "4d37d32d-a3c6-4cac-96b5-2686dbf720b3"
+    ]
+  ],
+  "groupRules": [
+    {
+      "group": "Sales",
+      "keywords": [
+        "sales",
+        "shop"
+      ]
+    },
+    {
+      "group": "Stock",
+      "keywords": [
+        "stock",
+        "picking"
+      ]
+    },
+    {
+      "group": "Customers",
+      "keywords": [
+        "customer",
+        "returns"
+      ]
+    },
+    {
+      "group": "Finance",
+      "keywords": [
+        "profit",
+        "cash"
+      ]
+    }
+  ]
+}

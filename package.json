@@ -1,0 +1,32 @@
+{
+  "name": "fabric-data-kit",
+  "description": "Explains Microsoft Fabric and maps your data for everyone in the business",
+  "license": "MIT",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "rayfin dev",
+    "demo": "npm run -w @rayfin-app/frontend demo",
+    "dev:frontend": "npm run -w @rayfin-app/frontend dev",
+    "build": "npm run catalog:missing && npm run -w @rayfin-app/shared build && npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build",
+    "build:fabric": "npm run -w @rayfin-app/shared build && npm run -w @rayfin-app/data build && npm run -w @rayfin-app/frontend build:fabric",
+    "lint": "npm run -w @rayfin-app/frontend lint",
+    "preview": "npm run -w @rayfin-app/frontend preview",
+    "test": "npm run -w @rayfin-app/frontend test",
+    "test:watch": "npm run -w @rayfin-app/frontend test:watch",
+    "typecheck": "tsc -b",
+    "pack:add": "node scripts/scaffold.mjs",
+    "rayfin:up": "rayfin up",
+    "catalog:generate": "node scripts/catalog/generate.mjs",
+    "catalog:missing": "node scripts/catalog/missing.mjs"
+  },
+  "devDependencies": {
+    "@microsoft/rayfin-cli": "^1.36.0-alpha",
+    "@microsoft/rayfin-guide": "^1.36.0-alpha",
+    "typescript": "~5.7.2"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "items": [
+    {
+      "id": "ade4a66d-3f45-4372-97c3-ff1c4bd836ec",
+      "type": "Lakehouse",
+      "name": "lake_raw",
+      "workspaceId": "e6060dd6-8a61-4574-9367-fdf12b52ef0e"
+    },
+    {
+      "id": "e5452b5a-edad-4c33-a6fe-b2483430a63d",
+      "type": "Lakehouse",
+      "name": "lake_clean",
+      "workspaceId": "e6060dd6-8a61-4574-9367-fdf12b52ef0e"
+    },
+    {
+      "id": "ef3418f4-44bc-4f5d-a64e-e514777a93f3",
+      "type": "Warehouse",
+      "name": "warehouse_gold",
+      "workspaceId": "e6060dd6-8a61-4574-9367-fdf12b52ef0e"
+    },
+    {
+      "id": "f60cb06d-20a0-43a6-a903-5cbdb431e623",
+      "type": "SemanticModel",
+      "name": "Sales model",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "7efa0fc7-143f-467b-b990-e6347bb79226",
+      "type": "SemanticModel",
+      "name": "Stock model",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "fb937482-fff8-45f9-b089-dcb7bc534a59",
+      "type": "SemanticModel",
+      "name": "Customer model",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "4d37d32d-a3c6-4cac-96b5-2686dbf720b3",
+      "type": "SemanticModel",
+      "name": "Finance model",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "e7ce28af-1d37-4933-b8da-0fe433a67223",
+      "type": "Report",
+      "name": "Daily Sales",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "ea5be01b-8bce-4457-98ee-b0c05c4b7441",
+      "type": "Report",
+      "name": "Sales by Region",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "26d58675-2f32-491f-a821-74967f84d068",
+      "type": "Report",
+      "name": "Online Shop Performance",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "b9fb641b-bf6f-41fa-9dbb-34514b2bc528",
+      "type": "Report",
+      "name": "Stock Levels",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "fdda37de-20d8-47a5-8c63-51f44230e57c",
+      "type": "Report",
+      "name": "Warehouse Picking",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "9f15191e-e405-4c03-845d-a52bc1ee2c64",
+      "type": "Report",
+      "name": "Customer Overview",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "a38cf486-a193-4031-98ab-f76b782b7876",
+      "type": "Report",
+      "name": "Customer Loyalty",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "544c160f-1016-41a6-819c-cf6e68f3ad2b",
+      "type": "Report",
+      "name": "Returns Analysis",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "36a3a902-be4f-4e1c-8bf7-895d608ad32e",
+      "type": "Report",
+      "name": "Monthly Profit",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "fa5100e9-8f3b-4c43-90cc-9e3177d60d3d",
+      "type": "Report",
+      "name": "Cash Flow",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "68b31d5c-47e7-43ab-9a17-41293cd0d1e7",
+      "type": "Report",
+      "name": "Daily Sales [test]",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    },
+    {
+      "id": "9d27822e-83e2-476b-ae03-88cc5b9be866",
+      "type": "Report",
+      "name": "Daily Sales",
+      "workspaceId": "7b5856da-ac8d-44f1-aad4-a3e0f9026137"
+    }
+  ],
+  "edges": [
+    [
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623",
+      "e7ce28af-1d37-4933-b8da-0fe433a67223"
+    ],
+    [
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623",
+      "ea5be01b-8bce-4457-98ee-b0c05c4b7441"
+    ],
+    [
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623",
+      "26d58675-2f32-491f-a821-74967f84d068"
+    ],
+    [
+      "7efa0fc7-143f-467b-b990-e6347bb79226",
+      "b9fb641b-bf6f-41fa-9dbb-34514b2bc528"
+    ],
+    [
+      "7efa0fc7-143f-467b-b990-e6347bb79226",
+      "fdda37de-20d8-47a5-8c63-51f44230e57c"
+    ],
+    [
+      "fb937482-fff8-45f9-b089-dcb7bc534a59",
+      "9f15191e-e405-4c03-845d-a52bc1ee2c64"
+    ],
+    [
+      "fb937482-fff8-45f9-b089-dcb7bc534a59",
+      "a38cf486-a193-4031-98ab-f76b782b7876"
+    ],
+    [
+      "fb937482-fff8-45f9-b089-dcb7bc534a59",
+      "544c160f-1016-41a6-819c-cf6e68f3ad2b"
+    ],
+    [
+      "4d37d32d-a3c6-4cac-96b5-2686dbf720b3",
+      "36a3a902-be4f-4e1c-8bf7-895d608ad32e"
+    ],
+    [
+      "4d37d32d-a3c6-4cac-96b5-2686dbf720b3",
+      "fa5100e9-8f3b-4c43-90cc-9e3177d60d3d"
+    ],
+    [
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623",
+      "68b31d5c-47e7-43ab-9a17-41293cd0d1e7"
+    ],
+    [
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623",
+      "9d27822e-83e2-476b-ae03-88cc5b9be866"
+    ],
+    [
+      "ade4a66d-3f45-4372-97c3-ff1c4bd836ec",
+      "e5452b5a-edad-4c33-a6fe-b2483430a63d"
+    ],
+    [
+      "e5452b5a-edad-4c33-a6fe-b2483430a63d",
+      "ef3418f4-44bc-4f5d-a64e-e514777a93f3"
+    ],
+    [
+      "ef3418f4-44bc-4f5d-a64e-e514777a93f3",
+      "f60cb06d-20a0-43a6-a903-5cbdb431e623"
+    ],
+    [
+      "ef3418f4-44bc-4f5d-a64e-e514777a93f3",
+      "7efa0fc7-143f-467b-b990-e6347bb79226"
+    ],
+    [
+      "ef3418f4-44bc-4f5d-a64e-e514777a93f3",
+      "fb937482-fff8-45f9-b089-dcb7bc534a59"
+    ],
+    [
+      "ef3418f4-44bc-4f5d-a64e-e514777a93f3",
+      "4d37d32d-a3c6-4cac-96b5-2686dbf720b3"
+    ]
+  ],
+  "unlinked": []
+}
