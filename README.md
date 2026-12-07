@@ -7,13 +7,12 @@
 A small React + Vite app with two pages: an animated walk through Fabric,<br />
 and a searchable map of your own lakehouses, warehouses, models and reports.
 
-[![GitHub stars](https://img.shields.io/github/stars/jmjmalik22/fabric-data-kit?style=flat-square&logo=github)](https://github.com/jmjmalik22/fabric-data-kit/stargazers)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft-Fabric-0078D4?style=flat-square)
-![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white)
+[![MIT license](docs/badges/license.svg)](LICENSE)
+![Microsoft Fabric](docs/badges/fabric.svg)
+![React](docs/badges/react.svg)
+![TypeScript](docs/badges/typescript.svg)
 
-<a href="#quick-start"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-4493F8?style=for-the-badge" height="40"></a> <a href="AGENTS.md#make-it-yours-replace-the-demo-with-the-users-fabric"><img alt="Make it yours" src="https://img.shields.io/badge/Make%20it%20yours-2EA043?style=for-the-badge" height="40"></a> <a href="https://fabricprep.com"><img alt="Study for Fabric exams on FabricPrep" src="https://img.shields.io/badge/Study%20for%20Fabric%20exams-FabricPrep-8250DF?style=for-the-badge" height="40"></a> <a href="https://www.linkedin.com/in/jitendra123/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40"></a>
+<a href="#quick-start"><img alt="Try the demo" src="docs/badges/try-the-demo.svg" height="40"></a> <a href="AGENTS.md#make-it-yours-replace-the-demo-with-the-users-fabric"><img alt="Make it yours" src="docs/badges/make-it-yours.svg" height="40"></a> <a href="https://fabricprep.com"><img alt="Study for Fabric exams on FabricPrep" src="docs/badges/fabricprep.svg" height="40"></a> <a href="https://www.linkedin.com/in/jitendra123/"><img alt="Connect on LinkedIn" src="docs/badges/linkedin.svg" height="40"></a>
 
 <br />
 
