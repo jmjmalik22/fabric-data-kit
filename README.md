@@ -13,7 +13,7 @@ and a searchable map of your own lakehouses, warehouses, models and reports.
 ![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<a href="#quick-start"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-4493F8?style=for-the-badge" height="40"></a> <a href="AGENTS.md#make-it-yours-replace-the-demo-with-the-users-fabric"><img alt="Make it yours" src="https://img.shields.io/badge/Make%20it%20yours-2EA043?style=for-the-badge" height="40"></a>
+<a href="#quick-start"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-4493F8?style=for-the-badge" height="40"></a> <a href="AGENTS.md#make-it-yours-replace-the-demo-with-the-users-fabric"><img alt="Make it yours" src="https://img.shields.io/badge/Make%20it%20yours-2EA043?style=for-the-badge" height="40"></a> <a href="https://fabricprep.com"><img alt="Study for Fabric exams on FabricPrep" src="https://img.shields.io/badge/Study%20for%20Fabric%20exams-FabricPrep-8250DF?style=for-the-badge" height="40"></a> <a href="https://www.linkedin.com/in/jitendra123/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40"></a>
 
 <br />
 
@@ -68,5 +68,7 @@ Then add your app URL to `allowedRedirectUris` in `rayfin/rayfin.yml` and run it
 | `npm run catalog:missing`  | Lists catalog items without a description.        |
 
 ## Credits
+
+Made by Jitendra Singh Malik ([LinkedIn](https://www.linkedin.com/in/jitendra123/)). Preparing for a Microsoft Fabric certification such as DP-600 or DP-700? Practise free at [FabricPrep](https://fabricprep.com).
 
 Built on the Microsoft Fabric Apps template (MIT License, Copyright (c) Microsoft Corporation). See `LICENSE`.
