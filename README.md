@@ -1,18 +1,32 @@
+<div align="center">
+
 # Data Kit
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft-Fabric-0078D4)
-![React](https://img.shields.io/badge/React-Vite-61DAFB?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
+**Show everyone in the business how Microsoft Fabric works, and what data you have.**
 
-Data Kit explains how Microsoft Fabric works and maps your own data for everyone in the business. It is a small React + Vite app with two pages.
+A small React + Vite app with two pages: an animated walk through Fabric,<br />
+and a searchable map of your own lakehouses, warehouses, models and reports.
+
+[![GitHub stars](https://img.shields.io/github/stars/jmjmalik22/fabric-data-kit?style=flat-square&logo=github)](https://github.com/jmjmalik22/fabric-data-kit/stargazers)
+[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft-Fabric-0078D4?style=flat-square)
+![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+<a href="#quick-start"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-4493F8?style=for-the-badge" height="40"></a> <a href="AGENTS.md#make-it-yours-replace-the-demo-with-the-users-fabric"><img alt="Make it yours" src="https://img.shields.io/badge/Make%20it%20yours-2EA043?style=for-the-badge" height="40"></a>
+
+<br />
+
+<img src="docs/screenshot.png" alt="Data Kit's How Fabric works page: five source systems outside Fabric send data into the lake, then through the warehouse, semantic models and reports to an AI agent." width="1000" />
+
+<sub>The demo shows a made-up outdoor-gear retailer. The company, its systems and its reports are fictional.</sub>
+
+</div>
+
+## What it does
 
 - **How Fabric works** is an animated walk from your source systems, through the lakehouse and warehouse, to semantic models, reports and AI agents.
-- **What data we have** is a searchable map of your real lakehouses, warehouses, semantic models and reports, with plain-English descriptions.
-
-![Data Kit screenshot](docs/screenshot.png)
-
-The demo shows a made-up outdoor-gear retailer. The company, its systems and its reports are fictional.
+- **What data we have** is a searchable map of your real lakehouses, warehouses, semantic models and reports, with plain-English descriptions. Click any box to follow its path.
 
 ## Quick start
 
